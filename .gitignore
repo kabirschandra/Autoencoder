@@ -3,10 +3,8 @@
 /build/
 /bin/
 /output/
-/data/
 *.o
 *.obj
 *.exe
 *.out
 *.d
-*.bin
